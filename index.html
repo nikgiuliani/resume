@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nikolas Giuliani | Software Engineer</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      body {
+        font-family: "Inter", sans-serif;
+        scroll-behavior: smooth;
+      }
+      .skill-tag {
+        transition: transform 0.2s;
+      }
+      .skill-tag:hover {
+        transform: translateY(-2px);
+      }
+      /* Custom scrollbar for dark mode */
+      ::-webkit-scrollbar {
+        width: 8px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #0f172a;
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #334155;
+        border-radius: 4px;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: #475569;
+      }
+    </style>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+  </head>
+  <body class="bg-slate-950 text-slate-200">
+    <nav
+      class="sticky top-0 bg-slate-950/80 backdrop-blur-md z-50 border-b border-slate-800"
+    >
+      <div
+        class="max-w-5xl mx-auto px-6 py-4 flex justify-between items-center"
+      >
+        <span class="font-bold text-xl tracking-tight text-white uppercase"
+          >NIKOLAS GIULIANI</span
+        >
+        <div
+          class="hidden md:flex space-x-8 text-sm font-medium"
+          style="display: flex; align-items: center"
+        >
+          <a href="#about" class="hover:text-blue-400 transition-colors"
+            >About</a
+          >
+          <a href="#experience" class="hover:text-blue-400 transition-colors"
+            >Experience</a
+          >
+          <a href="#projects" class="hover:text-blue-400 transition-colors"
+            >Projects</a
+          >
+          <a
+            href="#contact"
+            class="hover:text-blue-400 border px-4 py-2 rounded-full border-blue-500 text-blue-400 hover:bg-blue-500/10 transition-all"
+            >Contact</a
+          >
+        </div>
+      </div>
+    </nav>
+
+    <section
+      id="about"
+      class="max-w-5xl mx-auto px-6 py-24"
+      style="display: flex; flex-direction: row; justify-content: space-between"
+    >
+      <div class="max-w-2xl">
+        <img
+          src="headshot.jpg"
+          alt="Nikolas Giuliani Headshot"
+          class="w-32 h-32 md:w-60 md:h-60 rounded-full object-cover border-4 border-blue-100 shadow-md flex-shrink-0"
+        />
+      </div>
+      <div class="max-w-2xl">
+        <h2 class="text-blue-500 font-mono mb-4">Hi, my name is</h2>
+        <h1 class="text-5xl md:text-7xl font-extrabold text-white mb-6">
+          Nikolas Giuliani.
+        </h1>
+        <p
+          class="text-xl text-slate-400 leading-relaxed mb-10"
+          id="bio-text"
+        ></p>
+        <div class="flex flex-wrap gap-3" id="top-skills"></div>
+      </div>
+    </section>
+
+    <section id="experience" class="border-t border-slate-900">
+      <div class="max-w-5xl mx-auto px-6">
+        <div class="flex items-center gap-4 mb-12">
+          <h2 class="text-3xl font-bold text-white">Experience</h2>
+          <div class="h-px bg-slate-800 flex-grow"></div>
+        </div>
+        <div id="experience-list" class="space-y-16"></div>
+      </div>
+    </section>
+
+    <section id="projects" class="py-24 border-t border-slate-900">
+      <div class="max-w-5xl mx-auto px-6">
+        <div class="flex items-center gap-4 mb-12">
+          <h2 class="text-3xl font-bold text-white">Project Demos</h2>
+          <div class="h-px bg-slate-800 flex-grow"></div>
+        </div>
+        <div class="grid md:grid-cols-2 gap-8" id="project-list">
+          <div
+            class="group p-8 rounded-2xl bg-slate-900 border border-slate-800 hover:border-blue-500/50 transition-all"
+          >
+            <h3
+              class="font-bold text-xl mb-3 text-white group-hover:text-blue-400 transition-colors"
+            >
+              Embark
+            </h3>
+            <p class="text-slate-400 mb-6 text-sm leading-relaxed">
+              Language learning application used by tens of thousands of
+              missionaries of the Church of Jesus Christ of Latter-day Saints.
+              Dozens of available languages, and grew in popularity by more than
+              10% during my time on this project.
+            </p>
+            <a
+              href="https://tall.global/embark/"
+              class="inline-flex items-center text-blue-400 font-semibold hover:gap-2 transition-all"
+            >
+              View Source <span class="ml-1">→</span>
+            </a>
+          </div>
+          <div
+            class="group p-8 rounded-2xl bg-slate-900 border border-slate-800 hover:border-blue-500/50 transition-all"
+          >
+            <h3
+              class="font-bold text-xl mb-3 text-white group-hover:text-blue-400 transition-colors"
+            >
+              Restoration Basics
+            </h3>
+            <p class="text-slate-400 mb-6 text-sm leading-relaxed">
+              This was made in response to a project assignment for a religious
+              class taken during my university experience. I made the landing
+              page, the Core Doctrines page, added all the links, implemented
+              navigation, and deployed on Railway. I developed the application
+              using Angular and TypeScript.
+            </p>
+            <a
+              href="https://restorationbasics.up.railway.app/"
+              class="inline-flex items-center text-blue-400 font-semibold hover:gap-2 transition-all"
+            >
+              View Source <span class="ml-1">→</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="border-t border-slate-900 bg-slate-950/50">
+      <div class="max-w-5xl mx-auto px-6">
+        <div class="flex items-center gap-4 mb-12">
+          <h2 class="text-3xl font-bold text-white">Education</h2>
+          <div class="h-px bg-slate-800 flex-grow"></div>
+        </div>
+        <div id="education-list" class="grid md:grid-cols-2 gap-12"></div>
+      </div>
+    </section>
+
+    <footer id="contact" class="max-w-5xl mx-auto px-6 py-24 text-center">
+      <h2 class="text-4xl font-bold text-white mb-6">Get In Touch</h2>
+      <p class="text-slate-400 max-w-lg mx-auto">
+        Currently based in Vineyard, UT.
+      </p>
+      <p class="text-slate-400 max-w-lg mx-auto mb-10">
+        I'm always open to discussing new opportunities and technical projects.
+      </p>
+      <div class="flex justify-center space-x-10">
+        <a
+          href="mailto:anthony.giuliani26@gmail.com"
+          class="group flex flex-col items-center gap-3 text-slate-400 hover:text-white transition-all"
+        >
+          <div
+            class="w-12 h-12 rounded-full bg-slate-900 border border-slate-800 flex items-center justify-center group-hover:border-blue-500 group-hover:bg-blue-500/10 transition-all"
+          >
+            <i class="fa-regular fa-envelope text-xl text-blue-400"></i>
+          </div>
+          <span class="text-xs font-mono uppercase tracking-widest">Email</span>
+        </a>
+
+        <a
+          href="https://www.linkedin.com/in/nikolasgiuliani"
+          target="_blank"
+          class="group flex flex-col items-center gap-3 text-slate-400 hover:text-white transition-all"
+        >
+          <div
+            class="w-12 h-12 rounded-full bg-slate-900 border border-slate-800 flex items-center justify-center group-hover:border-blue-500 group-hover:bg-blue-500/10 transition-all"
+          >
+            <i class="fa-brands fa-linkedin-in text-xl text-blue-400"></i>
+          </div>
+          <span class="text-xs font-mono uppercase tracking-widest"
+            >LinkedIn</span
+          >
+        </a>
+      </div>
+
+      <p class="mt-20 text-slate-600 text-sm">© 2026 Nikolas Giuliani</p>
+    </footer>
+
+    <script>
+      // DATA OBJECT: Easily update your info here
+      const portfolioData = {
+        bio: "I've designed, implemented, tested, and improved features in products used around the world. As a full-stack engineer, I specialize in building scalable frontend and backend architectures that meet complex stakeholder needs.",
+        topSkills: [
+          "TypeScript",
+          "JavaScript",
+          "Python",
+          "Java",
+          "C#",
+          "C++",
+          "HTML/CSS",
+          "SQL",
+          "Angular",
+          "Ionic",
+          "React",
+          "Node.js",
+          "AWS",
+          "Docker",
+          "Salesforce",
+          "SOQL",
+          "Django",
+          "Spring Boot",
+          ".NET",
+          "FastAPI",
+          "MSSQL",
+          "MySQL",
+          "Postgres",
+          "Python Pandas",
+          "Airflow",
+          "DOMO",
+          "Tableau",
+          "Git",
+          "Scrum",
+          "Jira",
+          "AI Copilot",
+        ],
+        experience: [
+          {
+            company: "Select Health",
+            role: "Software Engineer II",
+            date: "Dec 2024 - Present",
+            location: "Murray, UT (Remote)",
+            points: [
+              "Utilized Angular, C#, .NET, and MSSQL to maintain quoting, broker, and group management applications.",
+              "Integrated Salesforce for improved data mutability, mobility, and consistency.",
+              "Led the implementation of a site-wide dark mode palette and user preference system.",
+              "Increased team task completion by 25% through efficient feature implementation.",
+            ],
+          },
+          {
+            company: "NICE Systems Ltd.",
+            role: "Associate Software Engineer",
+            date: "Feb 2024 - Dec 2024",
+            location: "Sandy, UT (Hybrid)",
+            points: [
+              "Built a new UI and filtration system for analytics applications servicing 25,000+ organizations.",
+              "Developed a Playwright testing suite to ensure high-speed application validation.",
+              "Managed database gateways using Java-based frameworks.",
+            ],
+          },
+          {
+            company: "Yatta (TLC Outsourced Processing)",
+            role: "Software Engineer",
+            date: "Feb 2023 - Feb 2024",
+            location: "Orem, UT (Hybrid)",
+            points: [
+              "Engineered fintech solutions using React, Python, Django, and FastAPI.",
+              "Rebuilt core applications to improve loan underwriting efficiency by 33%.",
+              "Implemented AWS Lambda functions with predictive models to save significant daily operational costs.",
+              "Led Agile/Scrum retrospectives and mentored junior developers.",
+            ],
+          },
+          {
+            company: "Missionary Training Center",
+            role: "Full Stack Developer",
+            date: "Mar 2022 - Feb 2023",
+            location: "Provo, UT (Remote)",
+            points: [
+              "Developed many new, effective, and efficient front-end features written in HTML, TypeScript, CSS, JavaScript, Node.js, and Angular architecture.",
+              "Added a feature to review missed questions in several activities that enhanced learning by 25%.",
+              "Tested dozens of software updates using industry methods to ensure changes met requirements.",
+              "Collaborated with a team to implement improvements in our software using Scrum.",
+            ],
+          },
+        ],
+        education: [
+          {
+            school: "Arizona State University",
+            degree: "Master of Engineering Science, Software Engineering",
+            years: "Jan 2026 - May 2028",
+            courses: [
+              "Software Engineering Principles and Concepts",
+              "Software Project, Process and Quality Management",
+              "Introduction to Systems Engineering",
+              "Software Design",
+              "Software Verification, Validation and Testing",
+              "Distributed Software Development",
+              "Artificial Neural Computation",
+            ],
+          },
+          {
+            school: "Brigham Young University",
+            degree: "Bachelor of Science, Information Systems",
+            years: "Aug 2021 - April 2024",
+            courses: [
+              "Data Structures and Algorithms",
+              "Introduction to Computer Programming",
+              "Computer Systems",
+              "Systems Analysis and Design",
+              "Database Systems",
+              "Principles of Business Programming",
+              "Machine Learning",
+              "Data Communication",
+              "Enterprise Application Development",
+              "IS Secruity and Controls",
+              "Predictive Analytics",
+              "IS Project Management",
+            ],
+          },
+        ],
+      };
+
+      // Populate Bio
+      document.getElementById("bio-text").innerText = portfolioData.bio;
+
+      // Populate Skills
+      const skillsContainer = document.getElementById("top-skills");
+      portfolioData.topSkills.forEach((skill) => {
+        const span = document.createElement("span");
+        span.className =
+          "skill-tag bg-blue-500/10 text-blue-400 border border-blue-500/20 px-4 py-1.5 rounded-full text-xs font-semibold tracking-wide uppercase";
+        span.innerText = skill;
+        skillsContainer.appendChild(span);
+      });
+
+      // Populate Experience
+      const expContainer = document.getElementById("experience-list");
+      portfolioData.experience.forEach((exp) => {
+        const div = document.createElement("div");
+        div.className = "relative pl-8 border-l border-slate-800";
+        div.innerHTML = `
+                <div class="absolute -left-1.5 top-0 h-3 w-3 rounded-full bg-blue-500"></div>
+                <div class="flex flex-col md:flex-row md:justify-between items-start mb-6">
+                    <div>
+                        <h3 class="text-2xl font-bold text-white">${
+                          exp.company
+                        }</h3>
+                        <p class="text-blue-400 font-medium text-lg italic">${
+                          exp.role
+                        }</p>
+                    </div>
+                    <div class="text-left md:text-right mt-2 md:mt-0">
+                        <p class="text-slate-300 font-mono text-sm uppercase tracking-tighter">${
+                          exp.date
+                        }</p>
+                        <p class="text-slate-500 text-xs mt-1 uppercase">${
+                          exp.location
+                        }</p>
+                    </div>
+                </div>
+                <ul class="space-y-4 text-slate-400">
+                    ${exp.points
+                      .map(
+                        (p) => `
+                        <li class="flex items-start gap-3">
+                            <span class="text-blue-500 mt-1.5 text-xs">▹</span>
+                            <span class="text-sm leading-relaxed">${p}</span>
+                        </li>
+                    `,
+                      )
+                      .join("")}
+                </ul>
+            `;
+        expContainer.appendChild(div);
+      });
+
+      // Populate Education
+      const eduContainer = document.getElementById("education-list");
+      portfolioData.education.forEach((edu) => {
+        const div = document.createElement("div");
+        div.className =
+          "bg-slate-900/50 border border-slate-800 p-8 rounded-2xl mb-6";
+
+        let coursesHtml = "";
+        if (edu.courses && edu.courses.length > 0) {
+          coursesHtml = `
+                    <div class="mt-6 pt-6 border-t border-slate-800">
+                        <p class="text-xs font-bold text-white uppercase tracking-widest mb-4">Relevant Courses</p>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-2">
+                            ${edu.courses
+                              .map(
+                                (course) => `
+                                <div class="flex items-center gap-2 text-slate-400 text-sm">
+                                    <span class="text-blue-500 text-[10px]">●</span>
+                                    <span>${course}</span>
+                                </div>
+                            `,
+                              )
+                              .join("")}
+                        </div>
+                    </div>
+                `;
+        }
+
+        div.innerHTML = `
+                <div>
+                  <h4 class="text-xl font-bold text-white mb-2">${edu.school}</h4>
+                  <p class="text-blue-400 font-medium">${edu.degree}</p>
+                  <p class="text-slate-500 font-mono text-xs uppercase mt-2 md:mt-0">${edu.years}</p>
+                </div>
+                ${coursesHtml}
+            `;
+        eduContainer.appendChild(div);
+      });
+    </script>
+  </body>
+</html>
